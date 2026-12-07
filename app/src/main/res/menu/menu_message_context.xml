@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/ctx_read_msg"
+        android:title="@string/ctx_read_msg" />
+
+    <item
+        android:id="@+id/ctx_reply_msg"
+        android:title="@string/ctx_reply_msg" />
+
+    <item
+        android:id="@+id/ctx_delete_msg"
+        android:icon="@drawable/ic_delete"
+        android:title="@string/ctx_delete_msg" />
+
+</menu>
